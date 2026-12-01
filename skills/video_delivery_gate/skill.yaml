@@ -1,0 +1,23 @@
+name: video_delivery_gate
+title: Video delivery gate
+description: Check a rendered video before you send it or claim a fix, so a re-render really differs and the exact flagged moments are verified.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-bf1f3c6f-454a-9f64-703d-5ae6cf1a5977
+  - message:c3fb6e82-e905-4524-a1c8-332d9debe868
+  - message:assistant-msg-97754cc7-5797-45b8-9233-c6bc98a5e706
+  - message:aff4509a-9594-438c-8901-4c81ec492a31
+  - message:assistant-msg-de9f7cab-cff8-4362-9767-cb712ad9fbd9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No user caught false fix claim and no delivered fix with a hash identical to the previous version in the 14 day window, with at least one video fix or delivery task in that window. A window with no such task is inconclusive, not a success.
+    window_days: 14
+  needs_review: false
+  rationale: 'Two user caught failures in one day share one missing gate. In the Rijal reel the assistant claimed a fix at 5.5s and 30.5s, then owned up that the sent v2 was byte identical to v1 and the underline glitch was still there at 5.2s and 30.0s. In the IGP explainer the user said even free Sonnet without a skill would do better, and the assistant admitted stacking skills added competing chrome and no single design direction. A third failure swapped two people because display order was trusted instead of filenames. Fragments of the lesson already exist in the unmanaged third party review-loop skill and in nepali-news-explainer, but neither is managed by this loop, neither is prompt listed, review-loop is tied to npm draft and sheet commands the Rijal reel did not use, and neither was invoked in these deliveries. This new managed skill is prompt listed and tool agnostic, and it teaches the three checks those files do not combine: hash must differ, frames must be checked at the exact flagged time rather than a later settled moment, and one primary skill must own the look. The 19 scattered tool failures and the 6 suppressed handoffs in the packet carry no repeated shape that grounds a second change, so no other proposal is made.'
+  review_after: 2026-12-13T20:24:48.484613+00:00
+  reviewed_at: 2026-11-29T20:24:48.484613+00:00
+  run_id: sirun_567d7d1cf9fd4d1d8bc4e7c0559cbe8e
