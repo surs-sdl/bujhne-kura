@@ -138,6 +138,9 @@ visual grammar and this skill for the pipeline and the quality bar.
   pills — never as scenery, never as a slow-zoom scene. Save every user
   upload under its ORIGINAL name as provided (strip only the platform
   suffix); if the name is numeric-only, ask the user to name it first.
+  **Watermark rule (user, 2026-12-01):** if a photo carries a watermark or
+  logo — a news portal's, a TV channel's, or any organisation's — crop it
+  out before use. Never show another outlet's watermark or logo in the video.
 - **No paid subscriptions, no API keys** for this work. The user supplies
   the SRT/audio himself.
 

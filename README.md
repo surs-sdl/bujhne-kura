@@ -17,14 +17,17 @@ photos and project files. Public, so the files can be fetched from anywhere
 - `maps/` — map data (pointed Nepal everywhere — never the pre-2020 border).
   `01-world-pointed.json`, `02-asia-pointed.json`, `03-nepal-pointed.json`,
   `04-nepal-local-bodies.json`, `05-nepal-rivers.json`, `07-nepal-districts-pointed.json`,
-  `09-nepal-constituencies.json`, `10-nepal-national-parks.json`,
-  `11-nepal-airports.json`, `12-nepal-peaks.json`, `nepal-pointed.geojson`,
-  `world-countries.json`.
-  Not here (too big to upload — GitHub web upload rejects files over 25 MB,
-  and the connector fails above ~4.5 MB): `09-nepal-constituencies.json`
-  (27 MB), `09-nepal-constituencies-original.json` (36 MB),
-  `06-nepal-wards.json` (106 MB), `08-nepal-roads.json` (687 MB, also over
-  GitHub's 100 MB/file limit) — kept on disk, Git LFS if ever needed.
+  `09-nepal-constituencies.json.gz` (pointed, gzipped — `gunzip` to use),
+  `10-nepal-national-parks.json`, `11-nepal-airports.json`,
+  `12-nepal-peaks.json`, `nepal-pointed.geojson`.
+  Large files are stored gzipped and split into 20 MB chunks (GitHub web
+  upload rejects files over 25 MB): `06-nepal-wards.json.gz.part00–01`
+  (wards, 106 MB) and `08-nepal-roads.json.gz.part00–05` (roads, 688 MB).
+  Recover with: `cat <name>.json.gz.part* > <name>.json.gz && gunzip
+  <name>.json.gz` — see `maps/RECOVER.md` for the exact commands + MD5s.
+  Deleted, not backed up: `09-nepal-constituencies-original.json` (old
+  border + 12 extra features; user, 2026-12-01) and `world-countries.json`
+  (subyfly TopoJSON, old pre-2020 border; replaced by `01-world-pointed.json`).
 - `photos/` — ONE flat folder, 24 unique photos directly under `photos/`,
   no per-project subfolders (user, 2026-12-01) — find any photo by searching
   its filename. People/places already uploaded by the user, under their

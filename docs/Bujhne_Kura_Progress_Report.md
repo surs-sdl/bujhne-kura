@@ -70,11 +70,19 @@ and the skill fonts/models are in it, plus the big map JSONs that fit
 **Photo-check rule:** before building any video, check `photos/` in the repo
 first; download what is there, and list what is missing for the user to
 provide — never guess, substitute or generate a photo.
-**Could NOT be uploaded:** `09-nepal-constituencies.json` (27 MB) and
-`09-nepal-constituencies-original.json` (36 MB) — GitHub's web upload rejects
-files over 25 MB and the connector fails above ~4.5 MB — plus `06-nepal-wards.json`
-(106 MB) and `08-nepal-roads.json` (687 MB, over GitHub's 100 MB/file limit).
-All four stay on disk only (`~/workspace/data/maps/`).
+**Could NOT be uploaded as plain files:** GitHub's web upload rejects
+files over 25 MB and the connector fails above ~4.5 MB — so the three big
+map files are stored gzipped instead: `09-nepal-constituencies.json.gz`
+(5.2 MB, pointed), wards as `06-nepal-wards.json.gz.part00–01` (2 chunks)
+and roads as `08-nepal-roads.json.gz.part00–05` (6 chunks). Recovery is
+lossless (`cat *.part* > file.json.gz && gunzip`, MD5s in `maps/RECOVER.md`).
+**Deleted, not backed up:** `09-nepal-constituencies-original.json` (old
+border + 12 extra features; deleted 2026-12-01 at the user's instruction,
+copy in trash, recoverable 30 days) and `world-countries.json` (subyfly
+TopoJSON, old pre-2020 border; replaced by `01-world-pointed.json`).
+**Watermark rule (user, 2026-12-01):** if a photo carries a news portal /
+TV / organisation watermark or logo, crop it out before use — never show
+another outlet's watermark/logo in a video. In the pipeline skill.
 
 ## Key verified facts (do not re-flag)
 
