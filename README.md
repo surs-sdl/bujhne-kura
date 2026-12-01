@@ -28,12 +28,13 @@ photos and project files. Public, so the files can be fetched from anywhere
   Deleted, not backed up: `09-nepal-constituencies-original.json` (old
   border + 12 extra features; user, 2026-12-01) and `world-countries.json`
   (subyfly TopoJSON, old pre-2020 border; replaced by `01-world-pointed.json`).
-- `photos/` — ONE flat folder, 24 unique photos directly under `photos/`,
+- `photos/` — ONE flat folder, 40 unique photos directly under `photos/`,
   no per-project subfolders (user, 2026-12-01) — find any photo by searching
   its filename. People/places already uploaded by the user, under their
   original names (Balen, Ravi, Gagan Thapa, Gyanendra Shahi, Prachanda,
   KP Oli, DP Aryal, Eaknarayan Aryal, Rameshwar Rai Yadav, Sher Bahadur
-  Kunwar, IGP Manoj KC, TIA workers, CIB office, brand logo, …).
+  Kunwar, IGP Manoj KC, TIA workers, CIB office, Ram Chandra Paudel,
+  Rastrapati Bhawan, Samsad, Gen Z andolan, brand logo, …).
   Filename = identity; the user's labelling wins over any web-photo match.
 - `projects/` — per-video working files: final script, beat plan, word timings.
 - `docs/` — progress report + full skill texts (handover docs).

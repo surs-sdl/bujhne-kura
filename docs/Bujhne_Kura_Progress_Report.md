@@ -66,7 +66,7 @@ Public repo: **https://github.com/surs-sdl/bujhne-kura** (account `surs-sdl`).
 All 48 video skills, docs, project files, small map JSONs, the FINAL CTA clip
 and the skill fonts/models are in it, plus the big map JSONs that fit
 (01-world, 02-asia, 03-nepal, 05-rivers). `photos/` is ONE flat folder
-(24 unique photos, no subfolders — find any photo by searching its filename).
+(40 unique photos, no subfolders — find any photo by searching its filename).
 **Photo-check rule:** before building any video, check `photos/` in the repo
 first; download what is there, and list what is missing for the user to
 provide — never guess, substitute or generate a photo.
