@@ -60,6 +60,22 @@ Companion file: `Bujhne_Kura_Video_Skills.md` (same folder) — the full video-e
 - **Goals:** Malaysia video goal still open (delivered, awaiting any further reaction); daily news briefings ongoing; two goals CLOSED at his request 2026-11-30 (Nijgadh map zoom v2 re-render; Balen India/China five-version pick) — do not re-raise either.
 - **Learning arrangement:** he keeps sending reference videos over time; analyse each frame by frame and fold the learning into the flat-vector-explainer skill / future videos.
 
+## GitHub backup (2026-12-01)
+
+Public repo: **https://github.com/surs-sdl/bujhne-kura** (account `surs-sdl`).
+All 48 video skills, docs, project files, small map JSONs, the FINAL CTA clip
+and the skill fonts/models are in it, plus the big map JSONs that fit
+(01-world, 02-asia, 03-nepal, 05-rivers). `photos/` is ONE flat folder
+(24 unique photos, no subfolders — find any photo by searching its filename).
+**Photo-check rule:** before building any video, check `photos/` in the repo
+first; download what is there, and list what is missing for the user to
+provide — never guess, substitute or generate a photo.
+**Could NOT be uploaded:** `09-nepal-constituencies.json` (27 MB) and
+`09-nepal-constituencies-original.json` (36 MB) — GitHub's web upload rejects
+files over 25 MB and the connector fails above ~4.5 MB — plus `06-nepal-wards.json`
+(106 MB) and `08-nepal-roads.json` (687 MB, over GitHub's 100 MB/file limit).
+All four stay on disk only (`~/workspace/data/maps/`).
+
 ## Key verified facts (do not re-flag)
 
 - **Malaysia case:** 750,000+ Nepali workers illegally charged 100 ringgit each for health/BMS tests; ~Rs 2.37 bn collected, Rs 1.69 bn transferred to Malaysia in **17 transactions** (Feb 2020–Feb 2024) via Micro Tech → Bestinet. **11 arrested**, incl. ex-labour ministers **Rameshwar Rai Yadav** (Nov 2019–Dec 2020) and **Sher Bahadur Kunwar** (Jun–Dec 2022, in CIB custody), ex-chief secretary **Eaknarayan Aryal** (in CIB custody). **DP Aryal** (current Speaker; labour minister Jan 2023 and Mar–Jul 2024): over ~Rs 21 crore went to Malaysia in his tenures; **CIB has NOT formally investigated him**; the recovered file bears **no signature of his** — transfer decisions were signed by then-labour secretary Eaknarayan Aryal. **DP Aryal and Eaknarayan Aryal are DIFFERENT people** (same surname). DP = blue patterned topi, grey suit.

@@ -61,7 +61,9 @@ visual grammar and this skill for the pipeline and the quality bar.
 Before building any video from a script, list every person/place the script
 names that needs a photo (leaders, buildings, locations). Check the GitHub
 backup repo first — `https://github.com/surs-sdl/bujhne-kura`, `photos/` —
-and download the needed photos from there (raw URLs). If a needed photo is
+and download the needed photos from there (raw URLs). `photos/` is ONE flat
+folder — every photo sits directly in `photos/` under its own name, no
+per-project subfolders (user, 2026-12-01), so search by filename. If a needed photo is
 NOT in the repo, do NOT guess, substitute, or generate one: list the missing
 images by name ("यो यो इमेज छैन, भिडियोमा चाहिन सक्छ — प्रदान गर्नुहोस्") and
 ask the user to provide them before building. A photo already in the repo is

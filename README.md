@@ -18,13 +18,19 @@ photos and project files. Public, so the files can be fetched from anywhere
   `01-world-pointed.json`, `02-asia-pointed.json`, `03-nepal-pointed.json`,
   `04-nepal-local-bodies.json`, `05-nepal-rivers.json`, `07-nepal-districts-pointed.json`,
   `09-nepal-constituencies.json`, `10-nepal-national-parks.json`,
-  `11-nepal-airports.json`, `12-nepal-peaks.json`, `nepal-pointed.geojson`.
-  Not here (too big for GitHub as regular files): `06-nepal-wards.json` (106 MB),
-  `08-nepal-roads.json` (687 MB) — kept on disk, Git LFS if ever needed.
-- `photos/` — people/places already uploaded by the user, under their original names.
-  `election-simultaneous/` (Balen, Ravi, Gagan Thapa, Gyanendra Shahi, Prachanda,
-  KP Oli, …), `malaysia-dp-aryal/` (DP Aryal, Eaknarayan Aryal, Rameshwar Rai Yadav,
-  Sher Bahadur Kunwar, IGP Manoj KC, TIA workers, CIB office, …), `brand/` (logo).
+  `11-nepal-airports.json`, `12-nepal-peaks.json`, `nepal-pointed.geojson`,
+  `world-countries.json`.
+  Not here (too big to upload — GitHub web upload rejects files over 25 MB,
+  and the connector fails above ~4.5 MB): `09-nepal-constituencies.json`
+  (27 MB), `09-nepal-constituencies-original.json` (36 MB),
+  `06-nepal-wards.json` (106 MB), `08-nepal-roads.json` (687 MB, also over
+  GitHub's 100 MB/file limit) — kept on disk, Git LFS if ever needed.
+- `photos/` — ONE flat folder, 24 unique photos directly under `photos/`,
+  no per-project subfolders (user, 2026-12-01) — find any photo by searching
+  its filename. People/places already uploaded by the user, under their
+  original names (Balen, Ravi, Gagan Thapa, Gyanendra Shahi, Prachanda,
+  KP Oli, DP Aryal, Eaknarayan Aryal, Rameshwar Rai Yadav, Sher Bahadur
+  Kunwar, IGP Manoj KC, TIA workers, CIB office, brand logo, …).
   Filename = identity; the user's labelling wins over any web-photo match.
 - `projects/` — per-video working files: final script, beat plan, word timings.
 - `docs/` — progress report + full skill texts (handover docs).
