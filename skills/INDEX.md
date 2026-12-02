@@ -28,6 +28,9 @@ for the same job.
   generic explainer work.
 
 ## Separate tools (not duplicates of the above — leave alone)
+- `thumbnail-design` — 9:16 dramatic thumbnails for Bujhne Kura videos.
+  9 approved samples in `samples/`; faces/places from real photos in the
+  repo `photos/` or provided by the user, never generated lookalikes.
 - `motion-explainer` — general Remotion pipeline (science-film template).
 - `news-explainer` — third-party news skill (presenter clips, sourcing,
   16:9 master; runs on video-studio-core).
