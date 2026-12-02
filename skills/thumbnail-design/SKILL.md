@@ -1,7 +1,7 @@
 ---
 name: thumbnail-design
 description: Make a dramatic 9:16 vertical thumbnail for a Bujhne Kura explainer video in the style of the user's approved thumbnails — big faces, bold Devanagari headline, relevant background, evidence props, minimal centered text. Use when the user asks for a thumbnail for a video. The 9 approved samples in this skill's samples/ folder are the style reference — study them first; the user does not need to re-send references.
-version: 1.2.0
+version: 1.2.1
 ---
 
 # Thumbnail Design — Bujhne Kura 9:16 dramatic poster
@@ -38,18 +38,22 @@ before generating a new one:
   Xi looming large above pulling puppet strings, Balen + Modi shaking
   hands below, Nepal/China/India flags (power-behind).
 
-## Faces and places — use real photos (user, 2026-12-02)
-- **Before generating, check the repo's `photos/`** (GitHub
+## Faces and places — use project assets (user, 2026-12-02)
+- **"GitHub ko pics" means the project's assets, not the samples.**
+  The assets live in the repo's `photos/` (GitHub
   `surs-sdl/bujhne-kura`, one flat folder — the photo-check rule in
-  `nepali-explainer-pipeline` Step 0) for the people and places the story
-  needs, **or use the images the user provides in the message.** Use those
-  real photos as the face/place reference for the thumbnail.
+  `nepali-explainer-pipeline` Step 0). Before generating, check
+  `photos/` for the people and places the story needs, **or use the
+  images the user provides in the message.** Use those real photos as
+  the face/place reference for the thumbnail.
+- **The samples are style reference only — never use a sample image as
+  a face or place in a new thumbnail.** The samples show the STYLE
+  (composition, colours, text). The faces in a new thumbnail come from
+  the project assets, not from the samples.
 - **Never invent a person's face from scratch.** If no real photo of a
   person exists in the repo or in the message, ask the user for one
   instead of generating a lookalike. A wrong face is worse than a
   missing thumbnail.
-- The samples above show the STYLE (composition, colours, text). The
-  faces in a new thumbnail come from real photos, not from the samples.
 
 ## The general pattern (distilled from all samples)
 - **Format:** vertical 9:16, 1080×1920. One image per call.
